@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaSys</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">Nova<span>Sys</span></div>
+    <nav>
+      <a href="#features">Возможности</a>
+      <a href="#stats">О нас</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <a class="btn-nav" href="#contact">Попробовать</a>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="tag">🚀 Версия 2026</p>
+      <h1>Платформа для<br><span>автоматизации</span><br>бизнеса</h1>
+      <p class="desc">Всё в одном месте — учёт, отчёты, аналитика. Без лишнего.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">Попробовать бесплатно</a>
+        <a href="#features" class="btn-outline">Узнать больше</a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="card-top">
+        <div class="dots">
+          <span style="background:#ef4444"></span>
+          <span style="background:#f59e0b"></span>
+          <span style="background:#22c55e"></span>
+        </div>
+        <small>Dashboard</small>
+      </div>
+      <div class="card-body">
+        <div class="kpi-row">
+          <div class="kpi"><b>₽2.4М</b><small>Выручка</small></div>
+          <div class="kpi"><b>847</b><small>Заказы</small></div>
+          <div class="kpi"><b>98%</b><small>SLA</small></div>
+        </div>
+        <div class="bars-label">Продажи по месяцам</div>
+        <div class="bars">
+          <div class="bar" style="height:40%"></div>
+          <div class="bar hi" style="height:65%"></div>
+          <div class="bar" style="height:50%"></div>
+          <div class="bar hi" style="height:80%"></div>
+          <div class="bar" style="height:55%"></div>
+          <div class="bar hi" style="height:95%"></div>
+          <div class="bar" style="height:70%"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <p class="section-tag">Что умеет система</p>
+    <h2>Возможности</h2>
+    <div class="cards">
+      <div class="fcard">
+        <div class="fcard-icon">🗄️</div>
+        <h3>Учёт данных</h3>
+        <p>Храните всё в одном месте. История, версии, доступы — под контролем.</p>
+      </div>
+      <div class="fcard">
+        <div class="fcard-icon">📈</div>
+        <h3>Аналитика</h3>
+        <p>Дашборды и графики в реальном времени. Видите картину целиком.</p>
+      </div>
+      <div class="fcard">
+        <div class="fcard-icon">📋</div>
+        <h3>Отчёты</h3>
+        <p>120+ шаблонов. Автоматическая отправка по расписанию на почту.</p>
+      </div>
+      <div class="fcard">
+        <div class="fcard-icon">🔗</div>
+        <h3>Интеграции</h3>
+        <p>Подключайтесь к 1С, CRM, банкам за пару кликов.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" id="stats">
+    <div class="stat">
+      <b class="num" data-target="1000">0</b><span>+</span>
+      <p>Клиентов</p>
+    </div>
+    <div class="stat">
+      <b class="num" data-target="50">0</b><span>+</span>
+      <p>Модулей</p>
+    </div>
+    <div class="stat">
+      <b class="num" data-target="99">0</b><span>%</span>
+      <p>Стабильность</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Напишите нам</h2>
+    <p>Оставьте заявку — ответим в течение часа</p>
+    <form id="form">
+      <input type="text" placeholder="Ваше имя" required />
+      <input type="email" placeholder="Email" required />
+      <button type="submit">Отправить →</button>
+    </form>
+  </section>
+
+  <footer>
+    <div class="logo">Nova<span>Sys</span></div>
+    <p>© 2026 NovaSys. Все права защищены.</p>
+  </footer>
+
+  <div class="modal" id="modal">
+    <div class="modal-box">
+      <div class="modal-icon">✅</div>
+      <h3>Готово!</h3>
+      <p>Мы получили вашу заявку и скоро свяжемся.</p>
+      <button onclick="closeModal()">Закрыть</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
